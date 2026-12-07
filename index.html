@@ -153,28 +153,17 @@ body.light{--bg:#f4f2ed;--surface:#fff;--surface2:#f0eee8;--card:#fff;--text:#20
 <script>
 (() => {
 'use strict';
-const catalog = [
-{id:1,title:"NAMO NAMO SATGURU NAMO",src:"songs/NAMO-NAMO-SATGURU-NAMO.mp3",artist:"Radhaswami",genre:"Bhajan"},
-{id:2,title:"BARAMBAR KARU VINTI",src:"songs/02-BARAMBAR-KARU-VINTI-RADHA-SWAMI-AAGE.mp3",artist:"Radhaswami",genre:"Bhajan"},
-{id:3,title:"KARU VINTI DOKARJODI",src:"songs/03 KARU VINTI DOKARJODI ARJ S",artist:"Radhaswami",genre:"Bhajan"},
-{id:4,title:"DARD DUKHI KE VIRHAN BHARI",src:"songs/04 DARD DUKHI KE VIRHAN BHARI",artist:"Radhaswami",genre:"Bhajan"},
-{id:5,title:"MERE PYARE GURU DATA",src:"songs/05-MERE-PYARE-GURU-DATA.mp3",artist:"Radhaswami",genre:"Bhajan"},
-{id:6,title:"GURU KI KAR HARDAM POOJA",src:"songs/06-GURU-KI-KAR-HARDAM-POOJA.mp3",artist:"Radhaswami",genre:"Bhajan"},
-{id:7,title:"GURU DHAYAN DHARO TUM",src:"songs/07-GURU-DHAYAN-DHARO-TUM.mp3",artist:"Radhaswami",genre:"Bhajan"},
-{id:8,title:"CHARAN SHARAN KI VANDANA",src:"songs/08 CHARAN SHARAN KI VANDANA",artist:"Radhaswami",genre:"Bhajan"},
-{id:9,title:"RADHA SWAMI NAAM SURIR",src:"songs/09-RADHA-SWAMI-NAAM-SURIR-MAN-MEIN.mp3",artist:"Radhaswami",genre:"Bhajan"},
-{id:10,title:"AARTI AAGE RADHA SWAMI KI",src:"songs/10-AARTI-AAGE-RADHA-SWAMI-KI.mp3",artist:"Radhaswami",genre:"Aarti"},
-{id:11,title:"NAMO NAMO SATGURU HAATH JODE",src:"songs/11-NAMO-NAMO-SATGURU-HAATH-JODE-KARU-VINNTI.mp3",artist:"Radhaswami",genre:"Bhajan"},
-{id:12,title:"MANWA TU BANA MADARI",src:"songs/12-MANWA-TU-BANA-MADARI.mp3",artist:"Radhaswami",genre:"Bhajan"},
-{id:13,title:"MAIN TO DHUDHAT DOLU",src:"songs/13-MAIN-TO-DHUDHAT-DOLU-HE-SATGURU.mp3",artist:"Radhaswami",genre:"Bhajan"},
-{id:14,title:"TAN MAN DHAN KI BAAZI",src:"songs/15-TAN-MAN-DHAN-KI-BAAZI-LA-LE.mp3",artist:"Radhaswami",genre:"Bhajan"},
-{id:15,title:"TANHE NAHI AAYA CHINA",src:"songs/16-TANHE-NAHI-AAYA-CHINA.mp3",artist:"Radhaswami",genre:"Bhajan"},
-{id:16,title:"Mera To Satguru Raazi Sai",src:"satsang/Mera To Satguru Raazi Sai.mp3",artist:"Radhaswami",genre:"Bhajan"},
-{id:17,title:"Satguru Mere Main Arj Karu Dar Tere",src:"satsang/Satguru Mere Main Arj Karu Dar Tere.mp3",artist:"Radhaswami",genre:"Bhajan"},
-{id:18,title:"बुझती ना कदे ज्योत धर्म की भाई जयभगवान",src:"satsang/बुझती ना कदे ज्योत धर्म की  भाई जयभगवान  .mp3",artist:"Radhaswami",genre:"Bhajan"},
-{id:19,title:"सत के धनी हो मेरी रंग दयो चुनरियां",src:"songs/सत_के_धनी_हो_मेरी_रंग_दयो_चुनरियां।_RSSD__RADHA_SWAMI_SHABAD_DINOD__RSSD_(128k).m4a",artist:"Radhaswami",genre:"Bhajan"},
-{id:20,title:"Kanwar Maharaj Ji at Dinod Farm",src:"Kanwar_maharaj_ji_at_Dinod_Farm____Radha_swami_dinod____Rssd_tv(0).m4a",artist:"Radhaswami",genre:"Bhajan"}
-];
+const songs = [
+      { id: 1, title: "NAMO NAMO SATGURU NAMO", src: "songs/NAMO-NAMO-SATGURU-NAMO.mp3", artist: "Radhaswami", genre: "Bhajan", duration: 270 },
+      { id: 2, title: "BARAMBAR KARU VINTI", src: "songs/02-BARAMBAR-KARU-VINTI-RADHA-SWAMI-AAGE.mp3", artist: "Radhaswami", genre: "Bhajan", duration: 315 },
+      { id: 3, title: "KARU VINTI DOKARJODI", src: "songs/03 KARU VINTI DOKARJODI ARJ S", artist: "Radhaswami", genre: "Bhajan", duration: 285 },
+      { id: 4, title: "DARD DUKHI KE VIRHAN BHARI", src: "songs/04 DARD DUKHI KE VIRHAN BHARI", artist: "Radhaswami", genre: "Bhajan", duration: 380 },
+      { id: 5, title: "MERE PYARE GURU DATA", src: "songs/05-MERE-PYARE-GURU-DATA.mp3", artist: "Radhaswami", genre: "Bhajan", duration: 330 },
+      { id: 6, title: "GURU KI KAR HARDAM POOJA", src: "songs/06-GURU-KI-KAR-HARDAM-POOJA.mp3", artist: "Radhaswami", genre: "Bhajan", duration: 290 },
+      { id: 7, title: "GURU DHAYAN DHARO TUM", src: "songs/07-GURU-DHAYAN-DHARO-TUM.mp3", artist: "Radhaswami", genre: "Bhajan", duration: 310 },
+      { id: 8, title: "CHARAN SHARAN KI VANDANA", src: "songs/08 CHARAN SHARAN KI VANDANA", artist: "Radhaswami", genre: "Bhajan", duration: 280 },
+      { id: 9, title: "RADHA SWAMI NAAM SURIR", src: "songs/09-RADHA-SWAMI-NAAM-SURIR-MAN-MEIN.mp3", artist: "Radhaswami", genre: "Bhajan", duration: 355 }
+       ]
 catalog.forEach(track => track.id = String(track.id));
 favorites = favorites.map(String);
 queue = queue.map(String);
